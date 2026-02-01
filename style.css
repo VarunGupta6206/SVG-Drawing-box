@@ -1,0 +1,28 @@
+body{
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    text-align: center;
+    background-color: #090101;
+    color: #57d055;
+    margin: 0;
+    padding: 20px;
+
+}
+svg{
+    border:2px solid #f2f5f2;
+    background-color: #121212;
+    cursor: crosshair;
+}
+button {
+    background-color: #121212;
+    color: #57d055;
+    border: 2px solid #57d055;
+    padding: 8px 16px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #57d055;
+    color: #121212;
+}
